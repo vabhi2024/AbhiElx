@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>abhielx.com</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #ffffff;
+      color: #2b294e;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .error-container {
+      max-width: 780px;
+      width: 100%;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .illustration-wrapper {
+      width: 100%;
+      max-width: 680px;
+      margin-bottom: 8px;
+    }
+
+    .illustration-wrapper svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .content h1 {
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      font-weight: 700;
+      color: #2c2a4a;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .content p {
+      font-size: clamp(0.9rem, 2vw, 1rem);
+      color: #6c7280;
+      line-height: 1.65;
+      margin-bottom: 32px;
+    }
+
+    .btn-back {
+      background-color: #17b2d1;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 50px;
+      padding: 14px 44px;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(23, 178, 209, 0.32);
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-back:hover {
+      background-color: #139cb8;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(23, 178, 209, 0.4);
+    }
+
+    .btn-back:active {
+      transform: translateY(0);
+    }
+
+    /* Subtle Ambient Animations */
+    .swing-sign {
+      animation: swing 3.5s ease-in-out infinite;
+    }
+
+    .floating-plane {
+      animation: floatPlane 4s ease-in-out infinite;
+    }
+
+    @keyframes swing {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-6deg); }
+    }
+
+    @keyframes floatPlane {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+  </style>
+</head>
+<body>
+  <main class="error-container">
+    <!-- Custom Vector Illustration -->
+    <div class="illustration-wrapper">
+      <svg viewBox="0 0 800 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="403 Forbidden Illustration">
+        <!-- Subtle Background Bricks -->
+        <g fill="#F0F4F8">
+          <rect x="95" y="130" width="44" height="16" rx="2" />
+          <rect x="65" y="152" width="44" height="16" rx="2" />
+          <rect x="65" y="174" width="32" height="16" rx="2" />
+
+          <rect x="290" y="75" width="46" height="16" rx="2" />
+
+          <rect x="490" y="45" width="44" height="16" rx="2" />
+          <rect x="542" y="45" width="34" height="16" rx="2" />
+          <rect x="490" y="67" width="30" height="16" rx="2" />
+          <rect x="528" y="67" width="48" height="16" rx="2" />
+          <rect x="538" y="89" width="44" height="16" rx="2" />
+
+          <rect x="695" y="155" width="44" height="16" rx="2" />
+          <rect x="712" y="177" width="44" height="16" rx="2" />
+        </g>
+
+        <!-- Large "403" Background Typography -->
+        <text x="400" y="310" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="700" font-size="295" fill="#EDF2F7" letter-spacing="-8">
+          403
+        </text>
+
+        <!-- Decorative Leaves on Right -->
+        <g transform="translate(650, 225)">
+          <path d="M12 85 C-5 55, -2 20, 15 0 C28 22, 26 55, 12 85 Z" fill="#8FA8C8" />
+          <path d="M16 85 C25 55, 45 35, 62 30 C52 55, 35 75, 16 85 Z" fill="#B8C9DF" />
+          <path d="M8 85 C-12 72, -22 52, -20 35 C-5 45, 5 65, 8 85 Z" fill="#CBD7E8" />
+        </g>
+
+        <!-- Center Archway Door inside the '0' -->
+        <g transform="translate(342, 130)">
+          <!-- Door Frame -->
+          <path d="M0 180 V58 C0 26, 26 0, 58 0 C90 0, 116 26, 116 58 V180 Z" fill="#FFFFFF" stroke="#64748B" stroke-width="3" />
+          <path d="M8 180 V60 C8 32, 30 10, 58 10 C86 10, 108 32, 108 60 V180" fill="none" stroke="#94A3B8" stroke-width="1.5" />
+          
+          <!-- Circular Porthole Window -->
+          <circle cx="58" cy="54" r="22" fill="#FFFFFF" stroke="#64748B" stroke-width="2.5" />
+          <circle cx="58" cy="54" r="15" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" />
+
+          <!-- Lock & Door Handle -->
+          <circle cx="22" cy="108" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="2" />
+          <circle cx="22" cy="108" r="1.5" fill="#64748B" />
+          <circle cx="22" cy="126" r="7" fill="#FFFFFF" stroke="#64748B" stroke-width="2" />
+          <rect x="20" y="124" width="16" height="4" rx="2" fill="#64748B" />
+
+          <!-- Hanging "CLOSE" Sign -->
+          <g class="swing-sign" style="transform-origin: 86px 96px;">
+            <polyline points="75,112 86,96 97,112" fill="none" stroke="#64748B" stroke-width="1.5" />
+            <circle cx="86" cy="96" r="2" fill="#64748B" />
+            <rect x="69" y="111" width="34" height="16" rx="2" fill="#64748B" transform="rotate(4 86 119)" />
+            <text x="86" y="122" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="7" fill="#FFFFFF" transform="rotate(4 86 119)">
+              CLOSE
+            </text>
+          </g>
+        </g>
+
+        <!-- Paper Airplane & Dashed Flight Trail -->
+        <g class="floating-plane">
+          <path d="M135 125 C180 140, 275 135, 275 168 C275 195, 195 182, 195 215 C195 245, 255 250, 290 250" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
+          <g transform="translate(110, 112) rotate(-12)">
+            <polygon points="0,10 28,0 20,22 14,14" fill="#94A3B8" />
+            <polygon points="28,0 14,14 16,21" fill="#64748B" />
+          </g>
+        </g>
+
+        <!-- Left Seated Person (Reading/Tablet) -->
+        <g transform="translate(275, 228)">
+          <!-- Legs & Shoes -->
+          <path d="M36 52 L14 68 L22 76 L46 65 Z" fill="#3B82F6" />
+          <path d="M38 56 L18 74 L26 80 L50 68 Z" fill="#2563EB" />
+          <path d="M14 68 L5 74 L12 79 L20 73 Z" fill="#93C5FD" />
+          <path d="M18 74 L9 80 L16 84 L24 78 Z" fill="#60A5FA" />
+          <!-- Torso (Teal Shirt) -->
+          <path d="M34 26 C44 26, 54 36, 54 58 L32 62 C30 48, 30 34, 34 26 Z" fill="#06B6D4" />
+          <!-- Head & Hair -->
+          <circle cx="34" cy="16" r="9" fill="#FDBA74" />
+          <path d="M25 16 C24 8, 34 4, 42 9 C45 12, 43 18, 39 18 C37 14, 31 13, 25 16 Z" fill="#1E1B4B" />
+          <!-- Arm & Tablet -->
+          <path d="M38 34 L24 44 L16 38" stroke="#FDBA74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="8" y="28" width="12" height="16" rx="2" transform="rotate(-18 14 36)" fill="#94A3B8" />
+        </g>
+
+        <!-- Right Standing Person -->
+        <g transform="translate(465, 172)">
+          <!-- Legs (Coral/Salmon Pants) -->
+          <path d="M22 74 L14 132 L23 132 L32 82 L36 132 L45 132 L40 74 Z" fill="#F87171" />
+          <!-- Shoes -->
+          <path d="M14 132 L4 137 L23 137 L23 132 Z" fill="#1E1B4B" />
+          <path d="M36 132 L28 137 L45 137 L45 132 Z" fill="#1E1B4B" />
+          <!-- Torso (Dark Navy Shirt) -->
+          <path d="M18 32 C18 28, 42 28, 44 34 L43 75 L19 75 Z" fill="#1E1B4B" />
+          <!-- Left Arm Raised -->
+          <path d="M22 36 L8 52 L2 46" stroke="#FDBA74" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+          <!-- Head & Hair -->
+          <circle cx="28" cy="16" r="10" fill="#FDBA74" />
+          <path d="M22 10 C22 2, 36 2, 39 12 C41 18, 38 25, 32 24 C32 18, 28 14, 22 10 Z" fill="#1E1B4B" />
+          <!-- Right Arm -->
+          <path d="M36 36 L44 54 L26 56" stroke="#FDBA74" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+
+        <!-- Ground Horizon Line -->
+        <line x1="125" y1="310" x2="675" y2="310" stroke="#94A3B8" stroke-width="3" stroke-linecap="round" />
+      </svg>
+    </div>
+
+    <!-- Error Text & Action Button -->
+    <div class="content">
+      <h1>We are Sorry,</h1>
+      <p>
+        The page has restricted by admin.<br />
+        Contact Administrator<br/>       
+      </p>
+      <button id="goBackBtn" class="btn-back" type="button">Back To Home</button>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const goBackBtn = document.getElementById('goBackBtn');
+
+      goBackBtn.addEventListener('click', () => {
+        if (window.history.length > 1 && document.referrer !== '') {
+          window.history.back();
+        } else {
+          window.location.href = '/';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
