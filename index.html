@@ -13,6 +13,7 @@
  <!-- Custom CSS -->
      <link rel="stylesheet" href="assets/css/style.css">
      <link rel="stylesheet" href="assets/css/hire.css">
+<link rel="stylesheet" href="assets/css/popup-home.css">
   
   <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -32,6 +33,24 @@
 <div class="loader-container">
   <img draggable="false" src="assets/images/preloader.gif" alt="">
 </div>
+<!-- pre loader end -->
+    
+<!-- New Year Popup Home Start -->
+<div class="ny-popup-overlay" id="nyPopup" role="dialog" aria-modal="true" aria-labelledby="nyTitle">
+  <canvas id="fireworksCanvas"></canvas>
+
+  <div class="ny-content">
+    <span class="ny-badge">✮ Advanced ✮</span>
+    <h2 class="ny-title" id="nyTitle">🅷🅰🅿🅿🆈 🅽🅴🆆 🆈🅴🅰🆁</h2>
+    <div class="ny-year">𝟮𝟬𝟮𝟳</div>
+    <p class="ny-message">
+      ❝ 𝕎𝕚𝕤𝕙𝕚𝕟𝕘 𝕪𝕠𝕦 𝕒 𝕪𝕖𝕒𝕣 𝕗𝕚𝕝𝕝𝕖𝕕 𝕨𝕚𝕥𝕙 𝕟𝕖𝕨 𝕒𝕕𝕧𝕖𝕟𝕥𝕦𝕣𝕖𝕤, 𝕓𝕠𝕝𝕕 𝕒𝕔𝕙𝕚𝕖𝕧𝕖𝕞𝕖𝕟𝕥𝕤, 𝕘𝕠𝕠𝕕 𝕙𝕖𝕒𝕝𝕥𝕙, 𝕒𝕟𝕕 𝕖𝕟𝕕𝕝𝕖𝕤𝕤 𝕛𝕠𝕪! ❞
+    </p>
+    <p class="ny-message">˚ ⋆｡˚✧ 𝕋𝕙𝕒𝕟𝕜 𝕐𝕠𝕦 ✧˚ ⋆｡˚</p>
+    <button class="ny-cta-btn" id="nyExploreBtn">Skip</button>
+  </div>
+</div>
+<!-- New Year Popup Home End -->
 
 <!-- navbar starts -->
 <header>
@@ -535,6 +554,7 @@ const scrollTopBtn = document.getElementById("scroll-top");
 
 <script src="assets/js/script.js"></script>
 <script src="assets/js/hire.js"></script>
+<script src="assets/js/popup-home.js"></script>
 
 </body>
 </html>
