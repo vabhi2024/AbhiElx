@@ -291,6 +291,29 @@ header .navbar ul li a:hover {
     font-size: 2.2rem;
   }
 }
+
+.wave-hand {
+      display: inline-block;
+      font-size: 6rem;
+      cursor: pointer;
+      transform-origin: 70% 70%;
+      animation: wave 2.5s ease-in-out infinite;
+    }
+    @keyframes wave {
+      0%   { transform: rotate( 0.0deg); }
+      10%  { transform: rotate(14.0deg); }
+      20%  { transform: rotate(-8.0deg); }
+      30%  { transform: rotate(14.0deg); }
+      40%  { transform: rotate(-4.0deg); }
+      50%  { transform: rotate(10.0deg); }
+      60%  { transform: rotate( 0.0deg); }
+      100% { transform: rotate( 0.0deg); } 
+    }
+
+#greeting {
+      font-size: 2rem;
+      color: #000;
+    }
 /* hero media queries ends*/
 /* hero section end */
 
