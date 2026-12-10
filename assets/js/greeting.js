@@ -3,15 +3,19 @@ function showGreeting() {
       let message = "";
 
       if (hour >= 5 && hour < 12) {
-        message = "Good Morning!";
+        message = "🌄 Good Morning!";
+
       } else if (hour === 12) {
-        message = "Good Noon!";
+        message = "🌞 Good Noon!";
+
       } else if (hour > 12 && hour < 17) {
-        message = "Good Afternoon!";
+        message = "☀️ Good Afternoon!";
+
       } else if (hour >= 17 && hour < 21) {
-        message = "Good Evening!";
+        message = "🌇 Good Evening!";
+
       } else {
-        message = "Good Night!";
+        message = "🌃 Good Night!";
       }
 
       document.getElementById("greeting").textContent = message;
