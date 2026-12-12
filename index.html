@@ -90,34 +90,44 @@
 <!-- hero section ends -->
 
  <!-- popup hire me -->
-  <div class="popup-overlay" id="popup">
+<div class="popup-overlay" id="popup">
   <div class="popup-box">    
-    <button class="close-x" onclick="closePopup()">✖</button>
+    <button type="button" class="close-x" onclick="closePopup()">✖</button>
     <h2 class="h2">
       <i class="fas fa-solid fa-user-plus"></i> Hire Me
     </h2>
-      
-  <form action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="fdff9149-19fc-4bf3-8a40-f83b405de0d0">
-      <input type="text" name="name" placeholder="Enter Name" required>      
-      <input type="email" name="email" placeholder="Enter Email" required>
-      <input type="number" name="number" placeholder="Enter Number" required>
-      <textarea name="message" rows="4" placeholder="Your Messages" required></textarea>
-      <button type="submit" class="buttn">Send Messeges</button>
-    </form>
-      
-  <div class="button-row">
-      <button class="btn-small call-btn" onclick="window.location.href='tel:+918005389500'">
+
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>      
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="number" name="number" placeholder="Your Number" maxlength="10" required>
+      <textarea name="message" rows="4" placeholder="Type Your Messages" required></textarea>
+      <button type="submit" class="buttn" id="submitBtn">Send Messages</button>
+    </form> 
+
+    <div class="button-row">
+      <button type="button" class="btn-small call-btn" onclick="window.location.href='tel:+918005389500'">
         <i class="fas fa-phone-alt"></i> Call Me
       </button>
-      <button class="btn-small wa-btn" onclick="window.location.href = 'https://wa.me/8005389500?text=Hello Abhi,';">
+      <button type="button" class="btn-small wa-btn" onclick="window.location.href = 'https://wa.me/8005389500?text=Hello Abhi,';">
         <i class="fab fa-brands fa-whatsapp"></i> WhatsApp
       </button>
     </div>
-      
   </div>
 </div>
- <!-- popup hire me ends -->
+
+<!-- 2. Thank You / Success Popup (Ab yeh #popup ke bahar hai) -->
+<div class="success-overlay" id="successPopup">
+  <div class="success-box">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="12" cy="12" r="10" fill="#28a745"/>
+      <path d="M8 12.5L10.5 15L16 9.5" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <h3>Thank you for submitting your request</h3>
+    <button type="button" class="ok-btn" onclick="closeSuccessPopup()">OK</button>
+  </div>
+</div>
+<!-- popup hire me ends -->
 
 <!-- about section starts -->
 <section class="about" id="about">
